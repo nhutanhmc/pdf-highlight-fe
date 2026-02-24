@@ -1,0 +1,13 @@
+/* Hiệu ứng nháy sáng và mờ dần cho vùng được Jump tới */
+@keyframes fadeOutBlack {
+    0% { background-color: rgba(0, 0, 0, 0.7); shadow: 0 0 10px rgba(0,0,0,0.5); }
+    70% { background-color: rgba(0, 0, 0, 0.3); }
+    100% { background-color: rgba(0, 0, 0, 0); }
+}
+
+.jump-highlight-overlay {
+    animation: fadeOutBlack 2s forwards;
+    border: 2px solid #000;
+    box-sizing: border-box;
+    border-radius: 2px;
+}
